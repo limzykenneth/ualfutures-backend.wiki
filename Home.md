@@ -1,1 +1,1 @@
-Welcome to the ualfutures-backend wiki!
+Please navigate through the wiki for info about how to use this site.
