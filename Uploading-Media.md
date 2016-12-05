@@ -1,0 +1,1 @@
+Some advice on uploading media for the best experience to the user.
