@@ -1,4 +1,4 @@
-Creating posts will probably what you will spend most of your time on when using the control panel. Before you create any posts, please read through this document and understand it fully or you may end up with some display problem on the front end.
+Creating posts will probably be what you will spend most of your time on when using the control panel. Before you create any posts, please read through this document and understand it fully or you may end up with some display problem on the front end.
 
 ***
 
