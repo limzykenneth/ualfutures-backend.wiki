@@ -24,4 +24,4 @@ External Event
 
 Where on the front end posts under the category "Futures Event" will be accessible under the URL `http://ualfutures.studio/#media/events/category=futures`. **Note:** For Events please do not include the word events right before the colon or somewhere on the front end you will end up with something that says `XYZ Event Event`. The other post types have no such restriction.
 
-However, please refrain from removing or deleting any existing field groups or categories unless you are certain there's no posts under it.
+However, please refrain from editing, removing or deleting any existing field groups or categories unless you are certain there's no posts under it.
